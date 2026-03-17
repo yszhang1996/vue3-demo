@@ -38,6 +38,11 @@ const routes: Array<RouteRecordRaw> = [
     path: '/chat/list',
     name: 'Chat',
     component: () => import(/* webpackChunkName: "chatpage" */ '@/views/chat')
+  },
+  {
+    path: '/range',
+    name: 'Range',
+    component: () => import(/* webpackChunkName: "range" */ '@/views/RangeView.vue')
   }
 ]
 

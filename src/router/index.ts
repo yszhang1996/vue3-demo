@@ -25,6 +25,11 @@ const routes: Array<RouteRecordRaw> = [
     component: () => import(/* webpackChunkName: "luckdraw" */ '@/views/LuckDraw.vue')
   },
   {
+    path: '/range',
+    name: 'DateRange',
+    component: () => import(/* webpackChunkName: "range" */ '@/views/DateRangeView.vue')
+  },
+  {
     path: '/address/list',
     name: 'Address',
     component: () => import(/* webpackChunkName: "address" */ '@/views/address/AddressList')

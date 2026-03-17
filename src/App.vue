@@ -10,6 +10,7 @@
       <van-tabbar-item icon="search" replace to="/about">About</van-tabbar-item>
       <van-tabbar-item icon="friends-o" replace to="/todoList">ToDo</van-tabbar-item>
       <van-tabbar-item icon="setting-o" replace to="/luckdraw">LuckDraw</van-tabbar-item>
+      <van-tabbar-item icon="date-o" replace to="/range">Range</van-tabbar-item>
     </van-tabbar>
   </div>
 </template>
